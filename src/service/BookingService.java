@@ -11,7 +11,7 @@ import java.util.List;
 
 public class BookingService {
 
-    // Core service responsible for booking, cancellation, and slot management
+// TODO: Review booking logic and improve validation
 
 
     private final List<TimeSlot> timeSlots;
