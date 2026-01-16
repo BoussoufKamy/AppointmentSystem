@@ -8,7 +8,11 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
+
 public class BookingService {
+
+    // Core service responsible for booking, cancellation, and slot management
+
 
     private final List<TimeSlot> timeSlots;
     private final List<Appointment> appointments;
