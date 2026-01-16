@@ -1,0 +1,6 @@
+id,clientName,staffName,serviceName,startTime,status
+65f03caf-b969-4302-86c3-2d040d53f44a,Ali Ben Salah,Dr. Nour,Consultation,2026-01-17T10:00:30.842620800,CANCELLED
+89b55104-2b77-422a-94d3-29b3dbc503db,kamy,Dr. Nour,consultation,2026-01-17T10:00:30.842620800,BOOKED
+1e402f43-ff75-4a3d-82b2-d9865be0256d,ONS,kamy,consultation,2026-01-18T09:00,BOOKED
+5b975c65-ec00-4ac4-b077-26b7679ecd94,nour,dr ons,eyes,2026-01-17T12:30,BOOKED
+2b606793-d150-423a-a6dd-c325b5572654,ons,dr haggui,consultation,2026-01-31T09:30,BOOKED

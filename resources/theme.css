@@ -1,0 +1,73 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: linear-gradient(to bottom right, #0f172a, #1e293b);
+}
+
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.subtitle {
+    -fx-text-fill: rgba(255,255,255,0.85);
+    -fx-font-size: 13px;
+}
+
+.card {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-background-radius: 16px;
+    -fx-padding: 14px;
+    -fx-border-color: rgba(255,255,255,0.16);
+    -fx-border-radius: 16px;
+}
+
+.label-white {
+    -fx-text-fill: rgba(255,255,255,0.9);
+}
+
+.text-field, .date-picker {
+    -fx-background-radius: 10px;
+    -fx-background-color: rgba(255,255,255,0.12);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: rgba(255,255,255,0.55);
+}
+
+.list-view {
+    -fx-background-radius: 12px;
+    -fx-background-color: rgba(255,255,255,0.06);
+}
+
+/* Base button style */
+.button {
+    -fx-background-radius: 12px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+/* Green button */
+.btn-primary {
+    -fx-background-color: #22c55e;
+    -fx-text-fill: #0b1220;
+}
+
+/* If JavaFX marks it as the default button, keep it green */
+.btn-primary:default {
+    -fx-background-color: #22c55e;
+    -fx-text-fill: #0b1220;
+}
+
+/* Hover effect */
+.btn-primary:hover {
+    -fx-opacity: 0.92;
+}
+
+/* Red button */
+.btn-danger {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: white;
+}
+
+.btn-danger:hover {
+    -fx-opacity: 0.92;
+}
